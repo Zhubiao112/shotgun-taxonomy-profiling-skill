@@ -1,0 +1,7 @@
+interface:
+  display_name: "Shotgun Taxonomy Profiling"
+  short_description: "Guide shotgun metagenome taxonomy profiling"
+  default_prompt: "Use $shotgun-taxonomy-profiling to review these shotgun metagenome inputs and database choices."
+
+policy:
+  allow_implicit_invocation: true

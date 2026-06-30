@@ -1,0 +1,3 @@
+sample,run_accession,instrument_platform,fastq_1,fastq_2,fasta
+P01_D0,run1,ILLUMINA,data/raw/P01_D0_R1.fastq.gz,data/raw/P01_D0_R2.fastq.gz,
+P01_D7,run1,ILLUMINA,data/raw/P01_D7_R1.fastq.gz,data/raw/P01_D7_R2.fastq.gz,

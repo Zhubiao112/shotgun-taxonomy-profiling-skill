@@ -1,0 +1,3 @@
+tool,db_name,db_params,db_path
+kraken2,piglet_kraken2,--quick,databases/kraken2/piglet_db.tar.gz
+metaphlan,mpa_vjan25,,databases/metaphlan/
